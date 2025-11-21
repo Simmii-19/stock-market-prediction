@@ -1,0 +1,7 @@
+# Created by pytest automatically.
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+

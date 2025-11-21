@@ -1,0 +1,10 @@
+[
+  "test_app.py::test_chatbot_response_route",
+  "test_app.py::test_graph_template",
+  "test_app.py::test_index_template_renders",
+  "test_app.py::test_login_and_access_home",
+  "test_app.py::test_mocked_prediction_response",
+  "test_app.py::test_redirect_if_not_logged_in",
+  "test_app.py::test_signup_page_loads",
+  "test_app.py::test_table_template"
+]
